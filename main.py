@@ -29,12 +29,3 @@ print(added)
 
 """ THIS IS A MULTILINE COMMENT """
 #when a variable is written in capital letter eg FRUITS,it represents a VIP
-
-print(num)
-num1 = 55
-num2 = "45"
-print(num1+num2)    # THIS WOULD GIVE YOU AN ERROR AS A INTEGER AND A STRING CAN'T BE ADDED
-
-print(str(num1)) #AS THE NUM1 HAS BEEN CONVERTED TO A STRING THE ANSWER WILL BE "
-
-print
